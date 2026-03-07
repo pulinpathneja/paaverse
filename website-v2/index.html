@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAAVerse — AI Micro-SaaS Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Nav -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a class="nav-logo" href="#">
+                <div class="logo-mark"></div>
+                <span>PAAVerse</span>
+            </a>
+            <div class="nav-links">
+                <a href="#products">Products</a>
+                <a href="#recipes">Recipes</a>
+                <a href="#channels">Channels</a>
+                <a href="#pricing">Pricing</a>
+            </div>
+            <div class="nav-right">
+                <button class="cmd-trigger" onclick="openCmdBar()" title="⌘K">
+                    <span class="cmd-icon">⌘K</span>
+                </button>
+                <button class="btn-primary btn-sm" onclick="openWaitlist()">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-glow"></div>
+        <div class="container">
+            <div class="hero-badge">15 products live across 7 domains</div>
+            <h1>Your AI micro-SaaS<br><span class="gradient-text">platform.</span></h1>
+            <p class="hero-sub">15 production-grade AI products. 7 domains. Delivered through API, WhatsApp, Slack, Email, Webhooks, or Dashboard. Subscribe to one or activate the entire platform.</p>
+            <div class="hero-actions">
+                <button class="btn-primary" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">Explore Products</button>
+                <button class="btn-ghost" onclick="document.getElementById('recipes').scrollIntoView({behavior:'smooth'})">View Recipes</button>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat"><span class="hero-stat-val">42,300+</span><span class="hero-stat-label">tasks completed</span></div>
+                <div class="hero-stat-sep"></div>
+                <div class="hero-stat"><span class="hero-stat-val">7</span><span class="hero-stat-label">domains</span></div>
+                <div class="hero-stat-sep"></div>
+                <div class="hero-stat"><span class="hero-stat-val">6</span><span class="hero-stat-label">delivery channels</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section" id="products">
+        <div class="container">
+            <h2>Products</h2>
+            <p class="section-sub">Real systems, real capabilities. Each product is a production-grade micro-SaaS you can put to work today.</p>
+            <div class="filter-row" id="filter-row"></div>
+            <div class="agent-grid" id="agent-grid"></div>
+        </div>
+    </section>
+
+    <!-- Recipes -->
+    <section class="section" id="recipes">
+        <div class="container">
+            <h2>Recipes</h2>
+            <p class="section-sub">Pre-built product stacks for common workflows. Bundle and save.</p>
+            <div class="recipe-grid" id="recipe-grid"></div>
+        </div>
+    </section>
+
+    <!-- Channels -->
+    <section class="section" id="channels">
+        <div class="container">
+            <h2>Deliver anywhere</h2>
+            <p class="section-sub">Every product works through multiple channels. Pick where your AI should reach you.</p>
+            <div class="channel-grid" id="channel-grid"></div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+        <div class="container">
+            <h2>Pricing</h2>
+            <p class="section-sub">Start free. Scale as you go.</p>
+            <div class="bento-grid bento-3">
+                <div class="bento-card pricing-card">
+                    <div class="pricing-label">Free Trial</div>
+                    <div class="pricing-amount">₹0</div>
+                    <p>Try any product free for 7 days. No credit card required.</p>
+                    <ul class="pricing-list">
+                        <li>Any product, 7 days</li>
+                        <li>Dashboard access</li>
+                        <li>Community support</li>
+                    </ul>
+                </div>
+                <div class="bento-card pricing-card featured">
+                    <div class="pricing-label">Per Product</div>
+                    <div class="pricing-amount">₹3K — ₹15K<span>/product/mo</span></div>
+                    <p>Subscribe to individual products. All channels included.</p>
+                    <ul class="pricing-list">
+                        <li>Full API access</li>
+                        <li>All delivery channels</li>
+                        <li>Priority support</li>
+                    </ul>
+                </div>
+                <div class="bento-card pricing-card">
+                    <div class="pricing-label">Platform</div>
+                    <div class="pricing-amount">₹49K<span>/mo</span></div>
+                    <p>All 15 products. All channels. All recipes. One subscription.</p>
+                    <ul class="pricing-list">
+                        <li>All products included</li>
+                        <li>Recipe bundles</li>
+                        <li>Dedicated support & SLA</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Ready to get started?</h2>
+                <p>Join the waitlist. Be among the first to access the platform.</p>
+                <form class="cta-form" id="cta-form">
+                    <input type="email" placeholder="you@company.com" required>
+                    <button type="submit" class="btn-primary">Join Waitlist</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <div class="nav-logo">
+                    <div class="logo-mark"></div>
+                    <span>PAAVerse</span>
+                </div>
+                <span class="footer-copy">AI micro-SaaS platform.</span>
+            </div>
+            <div class="footer-links">
+                <a href="#products">Products</a>
+                <a href="#recipes">Recipes</a>
+                <a href="#channels">Channels</a>
+                <a href="#pricing">Pricing</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Detail Modal -->
+    <div class="modal-overlay" id="agent-modal">
+        <div class="modal-box">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-tabs">
+                <button class="modal-tab active" data-tab="profile">Overview</button>
+                <button class="modal-tab" data-tab="chat">Talk to Agent</button>
+            </div>
+
+            <div class="modal-panel active" id="panel-profile">
+                <div class="modal-header" id="modal-header"></div>
+                <div class="modal-body" id="modal-body"></div>
+            </div>
+
+            <div class="modal-panel" id="panel-chat">
+                <div class="chat-messages" id="chat-messages"></div>
+                <div class="chat-typing" id="chat-typing" style="display:none">
+                    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                </div>
+                <div class="chat-suggestions" id="chat-suggestions"></div>
+                <div class="chat-input-row">
+                    <input type="text" id="chat-input" placeholder="Ask anything..." autocomplete="off">
+                    <button class="btn-primary btn-sm" id="chat-send">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Waitlist Modal -->
+    <div class="modal-overlay" id="waitlist-modal">
+        <div class="modal-box waitlist-box">
+            <button class="modal-close" onclick="closeWaitlist()">&times;</button>
+            <h2>Get Started</h2>
+            <p>Be among the first to access the AI micro-SaaS platform.</p>
+            <form class="cta-form" id="wl-form">
+                <input type="email" placeholder="you@company.com" required>
+                <button type="submit" class="btn-primary" style="width:100%">Join Waitlist</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Command Bar -->
+    <div class="cmd-overlay" id="cmd-bar">
+        <div class="cmd-box">
+            <div class="cmd-input-row">
+                <span class="cmd-search-icon">⌘</span>
+                <input type="text" id="cmd-input" placeholder="Search products, recipes, channels..." autocomplete="off">
+                <kbd class="cmd-esc" onclick="closeCmdBar()">ESC</kbd>
+            </div>
+            <div class="cmd-results" id="cmd-results"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

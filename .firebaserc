@@ -1,0 +1,18 @@
+{
+  "projects": {
+    "default": "paaverse-ai"
+  },
+  "targets": {
+    "paaverse-ai": {
+      "hosting": {
+        "main": [
+          "paaverse-ai"
+        ],
+        "v1": [
+          "version1-paaverse"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

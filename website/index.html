@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAAVerse — Your AI Workforce, Alive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="logo-diamond">
+                    <div class="logo-diamond-inner"></div>
+                </div>
+                <span class="logo-text">PAAVerse</span>
+            </a>
+            <div class="nav-links">
+                <a href="#live-dashboard">Live Dashboard</a>
+                <a href="#universes">Universes</a>
+                <a href="#wallet">Wallet</a>
+                <a href="#hiring">Hiring Models</a>
+                <a href="#companies">PAA Companies</a>
+            </div>
+            <a href="#waitlist" class="btn btn-primary btn-nav">Get Early Access</a>
+        </div>
+    </nav>
+
+    <!-- Hero — Agent-First -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="grid-bg"></div>
+            <div class="glow glow-1"></div>
+            <div class="glow glow-2"></div>
+            <div class="glow glow-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-left">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    12 agents active right now
+                </div>
+                <h1>Your AI workforce.<br><span class="gradient-text">Always on.</span></h1>
+                <p class="hero-subtitle">
+                    Hire personal assistant agents. Watch them work. Pay from one wallet.
+                    From a single task to an entire department — your agents never sleep.
+                </p>
+                <div class="hero-cta">
+                    <a href="#waitlist" class="btn btn-primary btn-lg">
+                        <span class="btn-icon">+</span> Hire Your First Agent
+                    </a>
+                    <a href="#live-dashboard" class="btn btn-ghost btn-lg">See Live Dashboard</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <!-- Live Agent Activity Preview -->
+                <div class="agent-preview">
+                    <div class="preview-header">
+                        <span class="preview-title">My Team — Live</span>
+                        <span class="preview-status"><span class="pulse-dot green"></span> 4 active</span>
+                    </div>
+                    <div class="agent-activity-feed">
+                        <div class="activity-item active">
+                            <div class="agent-avatar" style="--agent-color: #6c5ce7">CM</div>
+                            <div class="activity-content">
+                                <div class="activity-name">Content Manager</div>
+                                <div class="activity-task">Writing blog post: "10 Growth Hacks for..."</div>
+                                <div class="activity-progress">
+                                    <div class="progress-bar"><div class="progress-fill" style="width: 67%"></div></div>
+                                    <span>67%</span>
+                                </div>
+                            </div>
+                            <div class="activity-status working">Working</div>
+                        </div>
+                        <div class="activity-item active">
+                            <div class="agent-avatar" style="--agent-color: #00cec9">LM</div>
+                            <div class="activity-content">
+                                <div class="activity-name">Lead Manager</div>
+                                <div class="activity-task">Qualifying 23 new leads from LinkedIn</div>
+                                <div class="activity-meta">12 qualified &middot; 8 pending &middot; 3 rejected</div>
+                            </div>
+                            <div class="activity-status working">Working</div>
+                        </div>
+                        <div class="activity-item active">
+                            <div class="agent-avatar" style="--agent-color: #fd79a8">BK</div>
+                            <div class="activity-content">
+                                <div class="activity-name">Bookkeeper</div>
+                                <div class="activity-task">Reconciling Feb transactions (47/52)</div>
+                                <div class="activity-progress">
+                                    <div class="progress-bar"><div class="progress-fill" style="width: 90%"></div></div>
+                                    <span>90%</span>
+                                </div>
+                            </div>
+                            <div class="activity-status working">Working</div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="agent-avatar" style="--agent-color: #fdcb6e">SM</div>
+                            <div class="activity-content">
+                                <div class="activity-name">Social Media</div>
+                                <div class="activity-task">Scheduled 3 posts for tomorrow</div>
+                                <div class="activity-meta">Next run in 4h 22m</div>
+                            </div>
+                            <div class="activity-status idle">Idle</div>
+                        </div>
+                        <div class="activity-item completed">
+                            <div class="agent-avatar" style="--agent-color: #55efc4">RC</div>
+                            <div class="activity-content">
+                                <div class="activity-name">Recruiter</div>
+                                <div class="activity-task">Screened 142 resumes for Frontend Dev role</div>
+                                <div class="activity-meta">8 shortlisted &middot; Awaiting your review</div>
+                            </div>
+                            <div class="activity-status done">Done</div>
+                        </div>
+                    </div>
+                    <div class="preview-footer">
+                        <div class="wallet-mini">
+                            <span class="wallet-icon">&#9670;</span>
+                            <span>Wallet: <strong>&#8377;12,450</strong></span>
+                        </div>
+                        <span class="today-spend">Today: &#8377;340 spent</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Dashboard Section -->
+    <section class="section dashboard-section" id="live-dashboard">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Command Center</span>
+                <h2>Your Agent Dashboard</h2>
+                <p>Real-time visibility into every agent, every task, every rupee spent.</p>
+            </div>
+            <div class="dashboard">
+                <!-- Top Stats Bar -->
+                <div class="dash-stats">
+                    <div class="dash-stat">
+                        <div class="dash-stat-value">7</div>
+                        <div class="dash-stat-label">Active Agents</div>
+                    </div>
+                    <div class="dash-stat">
+                        <div class="dash-stat-value">34</div>
+                        <div class="dash-stat-label">Tasks Today</div>
+                    </div>
+                    <div class="dash-stat">
+                        <div class="dash-stat-value">96%</div>
+                        <div class="dash-stat-label">Success Rate</div>
+                    </div>
+                    <div class="dash-stat">
+                        <div class="dash-stat-value">18.5h</div>
+                        <div class="dash-stat-label">Time Saved</div>
+                    </div>
+                    <div class="dash-stat wallet-stat">
+                        <div class="dash-stat-value">&#8377;12,450</div>
+                        <div class="dash-stat-label">Wallet Balance</div>
+                    </div>
+                </div>
+
+                <!-- Agent Performance Cards -->
+                <div class="agent-cards">
+                    <div class="agent-card">
+                        <div class="agent-card-header">
+                            <div class="agent-avatar-lg" style="--agent-color: #6c5ce7">
+                                <span>CM</span>
+                                <div class="status-ring active"></div>
+                            </div>
+                            <div class="agent-info">
+                                <h4>Content Manager</h4>
+                                <span class="agent-universe">Content Universe</span>
+                            </div>
+                            <div class="agent-hiring-badge hourly">Hourly</div>
+                        </div>
+                        <div class="agent-card-body">
+                            <div class="current-task">
+                                <span class="task-label">Current Task</span>
+                                <span class="task-text">Writing blog post: "10 Growth Hacks..."</span>
+                            </div>
+                            <div class="agent-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">47</span>
+                                    <span class="metric-label">Tasks Done</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">98%</span>
+                                    <span class="metric-label">Quality</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">&#8377;2.1K</span>
+                                    <span class="metric-label">Total Spent</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="agent-card-footer">
+                            <span class="agent-rate">&#8377;45/hour</span>
+                            <span class="agent-uptime">Active 6h 22m today</span>
+                        </div>
+                    </div>
+
+                    <div class="agent-card">
+                        <div class="agent-card-header">
+                            <div class="agent-avatar-lg" style="--agent-color: #00cec9">
+                                <span>LM</span>
+                                <div class="status-ring active"></div>
+                            </div>
+                            <div class="agent-info">
+                                <h4>Lead Manager</h4>
+                                <span class="agent-universe">Sales Universe</span>
+                            </div>
+                            <div class="agent-hiring-badge monthly">Monthly</div>
+                        </div>
+                        <div class="agent-card-body">
+                            <div class="current-task">
+                                <span class="task-label">Current Task</span>
+                                <span class="task-text">Qualifying 23 leads from LinkedIn campaign</span>
+                            </div>
+                            <div class="agent-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">312</span>
+                                    <span class="metric-label">Leads Processed</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">94%</span>
+                                    <span class="metric-label">Accuracy</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">&#8377;5K</span>
+                                    <span class="metric-label">Monthly Cost</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="agent-card-footer">
+                            <span class="agent-rate">&#8377;5,000/month</span>
+                            <span class="agent-uptime">24/7 monitoring</span>
+                        </div>
+                    </div>
+
+                    <div class="agent-card">
+                        <div class="agent-card-header">
+                            <div class="agent-avatar-lg" style="--agent-color: #fd79a8">
+                                <span>BK</span>
+                                <div class="status-ring active"></div>
+                            </div>
+                            <div class="agent-info">
+                                <h4>Bookkeeper</h4>
+                                <span class="agent-universe">Finance Universe</span>
+                            </div>
+                            <div class="agent-hiring-badge task">Per Task</div>
+                        </div>
+                        <div class="agent-card-body">
+                            <div class="current-task">
+                                <span class="task-label">Current Task</span>
+                                <span class="task-text">Reconciling February transactions</span>
+                            </div>
+                            <div class="agent-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">890</span>
+                                    <span class="metric-label">Txns Processed</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">99.2%</span>
+                                    <span class="metric-label">Accuracy</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">&#8377;150</span>
+                                    <span class="metric-label">Per Reconcile</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="agent-card-footer">
+                            <span class="agent-rate">&#8377;150/task</span>
+                            <span class="agent-uptime">Completes in ~2hrs</span>
+                        </div>
+                    </div>
+
+                    <div class="agent-card">
+                        <div class="agent-card-header">
+                            <div class="agent-avatar-lg" style="--agent-color: #55efc4">
+                                <span>RC</span>
+                                <div class="status-ring idle"></div>
+                            </div>
+                            <div class="agent-info">
+                                <h4>Recruiter</h4>
+                                <span class="agent-universe">HR Universe</span>
+                            </div>
+                            <div class="agent-hiring-badge outcome">Per Hire</div>
+                        </div>
+                        <div class="agent-card-body">
+                            <div class="current-task">
+                                <span class="task-label">Last Completed</span>
+                                <span class="task-text">Screened 142 resumes — 8 shortlisted</span>
+                            </div>
+                            <div class="agent-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">3</span>
+                                    <span class="metric-label">Hires Made</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">92%</span>
+                                    <span class="metric-label">Retention</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">&#8377;2K</span>
+                                    <span class="metric-label">Per Hire</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="agent-card-footer">
+                            <span class="agent-rate">&#8377;2,000/successful hire</span>
+                            <span class="agent-uptime">Awaiting review</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wallet System -->
+    <section class="section wallet-section" id="wallet">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">One Wallet</span>
+                <h2>One Wallet. All Agents.</h2>
+                <p>Fund once. Deploy everywhere. Every agent, every task, one balance.</p>
+            </div>
+            <div class="wallet-showcase">
+                <div class="wallet-card-main">
+                    <div class="wallet-top">
+                        <div class="wallet-brand">
+                            <div class="wallet-logo">&#9670;</div>
+                            <span>PAAVerse Wallet</span>
+                        </div>
+                        <div class="wallet-balance-display">
+                            <span class="balance-label">Available Balance</span>
+                            <span class="balance-amount">&#8377;12,450</span>
+                        </div>
+                    </div>
+                    <div class="wallet-breakdown">
+                        <div class="spend-bar">
+                            <div class="spend-segment" style="width: 35%; background: #6c5ce7" data-label="Content"></div>
+                            <div class="spend-segment" style="width: 25%; background: #00cec9" data-label="Sales"></div>
+                            <div class="spend-segment" style="width: 20%; background: #fd79a8" data-label="Finance"></div>
+                            <div class="spend-segment" style="width: 12%; background: #55efc4" data-label="HR"></div>
+                            <div class="spend-segment" style="width: 8%; background: #fdcb6e" data-label="Other"></div>
+                        </div>
+                        <div class="spend-legend">
+                            <span><i style="background: #6c5ce7"></i> Content 35%</span>
+                            <span><i style="background: #00cec9"></i> Sales 25%</span>
+                            <span><i style="background: #fd79a8"></i> Finance 20%</span>
+                            <span><i style="background: #55efc4"></i> HR 12%</span>
+                            <span><i style="background: #fdcb6e"></i> Other 8%</span>
+                        </div>
+                    </div>
+                    <div class="wallet-transactions">
+                        <div class="txn-header">Recent Activity</div>
+                        <div class="txn-item">
+                            <div class="txn-agent" style="--agent-color: #6c5ce7">CM</div>
+                            <div class="txn-detail">
+                                <span class="txn-desc">Blog post completed: "10 Growth Hacks"</span>
+                                <span class="txn-time">2 min ago</span>
+                            </div>
+                            <span class="txn-amount debit">-&#8377;45</span>
+                        </div>
+                        <div class="txn-item">
+                            <div class="txn-agent" style="--agent-color: #00cec9">LM</div>
+                            <div class="txn-detail">
+                                <span class="txn-desc">Lead qualification batch (23 leads)</span>
+                                <span class="txn-time">18 min ago</span>
+                            </div>
+                            <span class="txn-amount debit">-&#8377;115</span>
+                        </div>
+                        <div class="txn-item">
+                            <div class="txn-agent" style="--agent-color: #fd79a8">BK</div>
+                            <div class="txn-detail">
+                                <span class="txn-desc">Invoice follow-up sent (3 clients)</span>
+                                <span class="txn-time">1h ago</span>
+                            </div>
+                            <span class="txn-amount debit">-&#8377;30</span>
+                        </div>
+                        <div class="txn-item credit-item">
+                            <div class="txn-agent wallet-topup">+</div>
+                            <div class="txn-detail">
+                                <span class="txn-desc">Wallet top-up via UPI</span>
+                                <span class="txn-time">Yesterday</span>
+                            </div>
+                            <span class="txn-amount credit">+&#8377;5,000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="wallet-features">
+                    <div class="wallet-feature">
+                        <div class="wf-icon">&#128176;</div>
+                        <h4>Single Balance</h4>
+                        <p>One wallet funds all agents. No separate subscriptions, no multiple billing cycles.</p>
+                    </div>
+                    <div class="wallet-feature">
+                        <div class="wf-icon">&#128200;</div>
+                        <h4>Spend Analytics</h4>
+                        <p>See exactly where every rupee goes. By agent, by universe, by task type. Set budget caps per agent.</p>
+                    </div>
+                    <div class="wallet-feature">
+                        <div class="wf-icon">&#128274;</div>
+                        <h4>Budget Controls</h4>
+                        <p>Set daily/weekly/monthly limits per agent. Get alerts before limits are hit. No surprises.</p>
+                    </div>
+                    <div class="wallet-feature">
+                        <div class="wf-icon">&#9889;</div>
+                        <h4>Auto Top-Up</h4>
+                        <p>Set a minimum balance and auto-recharge via UPI, card, or bank transfer. Agents never stop working.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hiring Models -->
+    <section class="section hiring-section" id="hiring">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Flexible</span>
+                <h2>Hire Your Way</h2>
+                <p>Every agent, every model. Pay only for what you use.</p>
+            </div>
+            <div class="hiring-grid">
+                <div class="hiring-card">
+                    <div class="hiring-icon">&#9889;</div>
+                    <h3>Per Task</h3>
+                    <p class="hiring-example">&#8377;10 - &#8377;500 per task</p>
+                    <p class="hiring-desc">Perfect for one-off jobs. Book a cab, generate an invoice, write a social post. Pay only when the task is done.</p>
+                    <ul class="hiring-usecases">
+                        <li>Book my cab to airport</li>
+                        <li>Generate this month's invoice</li>
+                        <li>Summarize this 50-page PDF</li>
+                        <li>Screen these 20 resumes</li>
+                    </ul>
+                    <div class="hiring-tag">Best for: Atomic tasks</div>
+                </div>
+                <div class="hiring-card">
+                    <div class="hiring-icon">&#9200;</div>
+                    <h3>Hourly</h3>
+                    <p class="hiring-example">&#8377;25 - &#8377;200/hour</p>
+                    <p class="hiring-desc">For work that takes focus time. Writing, research, data analysis. Agent works, clock ticks, you see progress live.</p>
+                    <ul class="hiring-usecases">
+                        <li>Write a 2000-word blog post</li>
+                        <li>Research competitor pricing</li>
+                        <li>Organize my CRM data</li>
+                        <li>Build a market analysis report</li>
+                    </ul>
+                    <div class="hiring-tag">Best for: Deep work</div>
+                </div>
+                <div class="hiring-card featured">
+                    <div class="hiring-badge-popular">Most Popular</div>
+                    <div class="hiring-icon">&#128197;</div>
+                    <h3>Monthly Retainer</h3>
+                    <p class="hiring-example">&#8377;1K - &#8377;50K/month</p>
+                    <p class="hiring-desc">Your always-on agent. Handles recurring work, monitors continuously, learns your preferences over time. Like a real employee.</p>
+                    <ul class="hiring-usecases">
+                        <li>Manage my social media daily</li>
+                        <li>Handle all lead qualification</li>
+                        <li>Run my bookkeeping 24/7</li>
+                        <li>Monitor brand mentions</li>
+                    </ul>
+                    <div class="hiring-tag">Best for: Ongoing roles</div>
+                </div>
+                <div class="hiring-card">
+                    <div class="hiring-icon">&#127919;</div>
+                    <h3>Outcome-Based</h3>
+                    <p class="hiring-example">Pay on results</p>
+                    <p class="hiring-desc">Agent only gets paid when the outcome is achieved. Aligned incentives. You define success, agent delivers or you don't pay.</p>
+                    <ul class="hiring-usecases">
+                        <li>&#8377;2K per successful hire</li>
+                        <li>&#8377;50 per qualified lead</li>
+                        <li>&#8377;500 per closed deal assist</li>
+                        <li>&#8377;100 per resolved ticket</li>
+                    </ul>
+                    <div class="hiring-tag">Best for: Measurable goals</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Universes (Compact) -->
+    <section class="section universes-section" id="universes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">30+ Domains</span>
+                <h2>Every Universe. Every Skill.</h2>
+                <p>Each universe is a deep pool of specialized agents, tools, and integrations.</p>
+            </div>
+            <div class="universe-orbit">
+                <div class="orbit-center">
+                    <span class="orbit-label">PAAVerse</span>
+                </div>
+                <div class="universe-rings">
+                    <div class="universe-chip" style="--i:0; --total:16; --ring:1">&#128200; Sales</div>
+                    <div class="universe-chip" style="--i:1; --total:16; --ring:1">&#128226; Marketing</div>
+                    <div class="universe-chip" style="--i:2; --total:16; --ring:1">&#9997; Content</div>
+                    <div class="universe-chip" style="--i:3; --total:16; --ring:1">&#128184; Finance</div>
+                    <div class="universe-chip" style="--i:4; --total:16; --ring:1">&#128101; HR</div>
+                    <div class="universe-chip" style="--i:5; --total:16; --ring:1">&#128187; Engineering</div>
+                    <div class="universe-chip" style="--i:6; --total:16; --ring:1">&#128202; Data</div>
+                    <div class="universe-chip" style="--i:7; --total:16; --ring:1">&#127897; Support</div>
+                    <div class="universe-chip" style="--i:8; --total:16; --ring:1">&#127970; Real Estate</div>
+                    <div class="universe-chip" style="--i:9; --total:16; --ring:1">&#127973; Healthcare</div>
+                    <div class="universe-chip" style="--i:10; --total:16; --ring:1">&#128722; E-commerce</div>
+                    <div class="universe-chip" style="--i:11; --total:16; --ring:1">&#9878; Legal</div>
+                    <div class="universe-chip" style="--i:12; --total:16; --ring:1">&#127916; Video</div>
+                    <div class="universe-chip" style="--i:13; --total:16; --ring:1">&#9917; Sports</div>
+                    <div class="universe-chip" style="--i:14; --total:16; --ring:1">&#127891; Education</div>
+                    <div class="universe-chip" style="--i:15; --total:16; --ring:1">&#128640; Martech</div>
+                </div>
+            </div>
+            <!-- Universe Cards Grid -->
+            <div class="universe-detail-grid">
+                <div class="ud-card">
+                    <div class="ud-icon">&#128200;</div>
+                    <h4>Sales Universe</h4>
+                    <p>Prospecting, CRM, follow-ups, pipeline, proposals</p>
+                    <span class="ud-agents">12 agent types</span>
+                </div>
+                <div class="ud-card">
+                    <div class="ud-icon">&#128226;</div>
+                    <h4>Marketing Universe</h4>
+                    <p>Campaigns, ads, attribution, A/B testing, audiences</p>
+                    <span class="ud-agents">15 agent types</span>
+                </div>
+                <div class="ud-card">
+                    <div class="ud-icon">&#9997;</div>
+                    <h4>Content Universe</h4>
+                    <p>Blogs, social, video scripts, SEO, repurposing</p>
+                    <span class="ud-agents">10 agent types</span>
+                </div>
+                <div class="ud-card">
+                    <div class="ud-icon">&#128184;</div>
+                    <h4>Finance Universe</h4>
+                    <p>Bookkeeping, invoicing, tax, payroll, reconciliation</p>
+                    <span class="ud-agents">8 agent types</span>
+                </div>
+                <div class="ud-card">
+                    <div class="ud-icon">&#128101;</div>
+                    <h4>HR Universe</h4>
+                    <p>Recruiting, screening, onboarding, leave, culture</p>
+                    <span class="ud-agents">9 agent types</span>
+                </div>
+                <div class="ud-card">
+                    <div class="ud-icon">&#127973;</div>
+                    <h4>Healthcare Universe</h4>
+                    <p>Scheduling, claims, follow-ups, billing, compliance</p>
+                    <span class="ud-agents">11 agent types</span>
+                </div>
+                <div class="ud-card">
+                    <div class="ud-icon">&#128722;</div>
+                    <h4>E-commerce Universe</h4>
+                    <p>Catalog, pricing, inventory, reviews, fulfillment</p>
+                    <span class="ud-agents">13 agent types</span>
+                </div>
+                <div class="ud-card">
+                    <div class="ud-icon">&#9878;</div>
+                    <h4>Legal Universe</h4>
+                    <p>Contracts, research, filings, compliance, billing</p>
+                    <span class="ud-agents">8 agent types</span>
+                </div>
+            </div>
+            <div class="more-universes">
+                <span>+ 22 more universes: Real Estate, Education, Sports, Video & Audio, Music, Gaming, Agriculture, Construction, Hospitality, Logistics, Parenting, Travel, Home, Health & Wellness...</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAA Companies -->
+    <section class="section companies-section" id="companies">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Agent Teams</span>
+                <h2>PAA Companies</h2>
+                <p>Pre-built teams of agents working together as your virtual department. Hire an entire team, pay from your wallet.</p>
+            </div>
+            <div class="companies-scroll">
+                <div class="company-card-v2">
+                    <div class="cc-top">
+                        <div class="cc-agents-row">
+                            <div class="agent-avatar-sm" style="--agent-color: #6c5ce7">CW</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #a29bfe">DE</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #74b9ff">SM</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #00cec9">AN</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #55efc4">SE</div>
+                        </div>
+                        <span class="cc-count">5 agents</span>
+                    </div>
+                    <h4>Brand Manager</h4>
+                    <p>Maintains brand voice, content calendar, social posting, mention monitoring, performance analytics.</p>
+                    <div class="cc-universes">Content + Design + Marketing + Data</div>
+                    <div class="cc-price">From &#8377;15K/mo from wallet</div>
+                </div>
+                <div class="company-card-v2">
+                    <div class="cc-top">
+                        <div class="cc-agents-row">
+                            <div class="agent-avatar-sm" style="--agent-color: #00cec9">PR</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #0984e3">EM</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #6c5ce7">CR</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #fdcb6e">SC</div>
+                        </div>
+                        <span class="cc-count">4 agents</span>
+                    </div>
+                    <h4>Lead Manager</h4>
+                    <p>Captures leads, scores, nurtures with sequences, updates CRM, hands off qualified leads.</p>
+                    <div class="cc-universes">Sales + Data + Communication</div>
+                    <div class="cc-price">From &#8377;5K/mo from wallet</div>
+                </div>
+                <div class="company-card-v2">
+                    <div class="cc-top">
+                        <div class="cc-agents-row">
+                            <div class="agent-avatar-sm" style="--agent-color: #fd79a8">TX</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #e17055">RC</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #fdcb6e">IN</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #fab1a0">RP</div>
+                        </div>
+                        <span class="cc-count">4 agents</span>
+                    </div>
+                    <h4>Bookkeeper</h4>
+                    <p>Categorizes transactions, reconciles accounts, generates invoices, follows up payments, prepares reports.</p>
+                    <div class="cc-universes">Finance + Data + Communication</div>
+                    <div class="cc-price">From &#8377;3K/mo from wallet</div>
+                </div>
+                <div class="company-card-v2 featured">
+                    <div class="cc-featured-tag">Full Back-Office</div>
+                    <div class="cc-top">
+                        <div class="cc-agents-row">
+                            <div class="agent-avatar-sm" style="--agent-color: #6c5ce7">LD</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #00cec9">MK</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #fd79a8">BK</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #55efc4">HR</div>
+                            <div class="agent-avatar-sm" style="--agent-color: #fdcb6e">OP</div>
+                        </div>
+                        <span class="cc-count">5 agents</span>
+                    </div>
+                    <h4>Startup-in-a-Box</h4>
+                    <p>Your entire virtual back-office. Leads, marketing, books, hiring, and operations.</p>
+                    <div class="cc-universes">Sales + Marketing + Finance + HR + Ops</div>
+                    <div class="cc-price">From &#8377;30K/mo from wallet</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works (3 steps) -->
+    <section class="section how-section" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">3 Steps</span>
+                <h2>Start in 60 Seconds</h2>
+            </div>
+            <div class="steps-row">
+                <div class="step-v2">
+                    <div class="step-num">1</div>
+                    <h3>Fund Your Wallet</h3>
+                    <p>Add funds via UPI, card, or bank transfer. Start with as little as &#8377;100.</p>
+                </div>
+                <div class="step-connector">
+                    <svg width="60" height="20"><path d="M0 10 H50 L45 5 M50 10 L45 15" stroke="rgba(108,92,231,0.5)" fill="none" stroke-width="2"/></svg>
+                </div>
+                <div class="step-v2">
+                    <div class="step-num">2</div>
+                    <h3>Hire Agents</h3>
+                    <p>Browse universes, pick agents or hire a full team. Choose per-task, hourly, or monthly.</p>
+                </div>
+                <div class="step-connector">
+                    <svg width="60" height="20"><path d="M0 10 H50 L45 5 M50 10 L45 15" stroke="rgba(108,92,231,0.5)" fill="none" stroke-width="2"/></svg>
+                </div>
+                <div class="step-v2">
+                    <div class="step-num">3</div>
+                    <h3>Watch Them Work</h3>
+                    <p>See real-time progress, approve critical actions, track spend — all from your dashboard.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-section" id="waitlist">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-left">
+                    <h2>Ready to hire your first agent?</h2>
+                    <p>Join the waitlist. Be among the first to build your AI workforce.</p>
+                </div>
+                <div class="cta-right">
+                    <form class="waitlist-form" id="waitlist-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit" class="btn btn-primary btn-lg">Join Waitlist</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-row">
+                <div class="footer-brand">
+                    <div class="logo-diamond small"><div class="logo-diamond-inner"></div></div>
+                    <span class="logo-text">PAAVerse</span>
+                    <p>The Agentic Workforce Ecosystem</p>
+                </div>
+                <div class="footer-links-row">
+                    <a href="#live-dashboard">Dashboard</a>
+                    <a href="#universes">Universes</a>
+                    <a href="#wallet">Wallet</a>
+                    <a href="#hiring">Pricing</a>
+                    <a href="#companies">Companies</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PAAVerse. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

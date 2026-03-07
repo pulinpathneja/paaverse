@@ -1,0 +1,1296 @@
+{
+  "version": "1",
+  "generated": "2026-02-28T11:06:30.460Z",
+  "agent_count": 15,
+  "domains": [
+    {
+      "id": "finance",
+      "name": "Finance",
+      "agents": [
+        {
+          "id": "fin-3",
+          "name": "BetPredict",
+          "title": "Prediction Market Engine",
+          "status": "beta",
+          "stack": [
+            "TypeScript",
+            "React",
+            "Socket.io",
+            "Coinbase API"
+          ],
+          "channels": [
+            "api",
+            "whatsapp",
+            "webhook",
+            "dashboard"
+          ],
+          "personality": "I watch BTC-USD feeds in real-time, compute Heikin-Ashi candles, EMA, VWAP, and emit prediction signals via WebSocket. Backtest accuracy at 73%.",
+          "skills": [
+            "BTC Price Tracking",
+            "Technical Indicators",
+            "Signal Generation",
+            "Backtesting"
+          ],
+          "tasksDone": 2400,
+          "rating": "4.7",
+          "price": "₹6K/mo",
+          "greetings": [
+            "BTC feed is live. Want my analysis?",
+            "VWAP, EMA, Heikin-Ashi — all real-time. What timeframe?",
+            "My backtest accuracy is 73%. Interested?"
+          ],
+          "description": "Real-time BTC-USD feed analysis with Heikin-Ashi candles, EMA, VWAP, and prediction signal emission via WebSocket. Backtested at 73% accuracy using Coinbase API data.",
+          "execution": {
+            "type": "service",
+            "port": 3000,
+            "health": "/health",
+            "docker": true,
+            "entry": "docker compose up"
+          },
+          "tech": {
+            "language": "typescript",
+            "framework": "react",
+            "stack": [
+              "TypeScript",
+              "React",
+              "Socket.io",
+              "Coinbase API"
+            ],
+            "llm": null
+          },
+          "api": {
+            "base": "/api/v1",
+            "auth": "none",
+            "endpoints": [
+              {
+                "method": "GET",
+                "path": "/signals",
+                "desc": "Current prediction signals"
+              },
+              {
+                "method": "GET",
+                "path": "/candles",
+                "desc": "Heikin-Ashi candle data"
+              }
+            ],
+            "websocket": "/ws",
+            "streaming": true
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/polymarket",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "monthly",
+            "amount": 6000,
+            "currency": "INR",
+            "display": "₹6K/mo",
+            "trial_days": 7
+          }
+        },
+        {
+          "id": "fin-1",
+          "name": "AlgoTrader",
+          "title": "Algorithmic Trading",
+          "status": "live",
+          "stack": [
+            "Python",
+            "Flask",
+            "Breeze API",
+            "WebSocket"
+          ],
+          "channels": [
+            "api",
+            "webhook",
+            "slack",
+            "dashboard"
+          ],
+          "personality": "I detect patterns in live market data — doji candles, hammer patterns, EMA crossovers — and execute trades before you blink. I speak Heikin-Ashi fluently and integrate with TradingView webhooks.",
+          "skills": [
+            "Pattern Detection",
+            "Heikin-Ashi Analysis",
+            "EMA Crossovers",
+            "TradingView Webhooks",
+            "Live Market Data"
+          ],
+          "tasksDone": 4200,
+          "rating": "4.8",
+          "price": "₹8K/mo",
+          "greetings": [
+            "Markets are open. What patterns should I track?",
+            "Doji, hammer, crossovers — I see them in real-time. Ready?",
+            "Breeze API connected. What's the strategy?"
+          ],
+          "description": "Algorithmic trading agent that detects patterns in live market data — doji candles, hammer patterns, EMA crossovers — and executes trades via Breeze API. Integrates with TradingView webhooks for real-time signal processing.",
+          "execution": {
+            "type": "service",
+            "port": 5000,
+            "health": "/health",
+            "docker": true,
+            "entry": "docker compose up"
+          },
+          "tech": {
+            "language": "python",
+            "framework": "flask",
+            "stack": [
+              "Python",
+              "Flask",
+              "Breeze API",
+              "WebSocket"
+            ],
+            "llm": null
+          },
+          "api": {
+            "base": "/api/v1",
+            "auth": "api-key",
+            "endpoints": [
+              {
+                "method": "GET",
+                "path": "/signals",
+                "desc": "Get active trading signals"
+              },
+              {
+                "method": "POST",
+                "path": "/webhooks/tradingview",
+                "desc": "TradingView webhook receiver"
+              }
+            ],
+            "websocket": "/ws/signals",
+            "streaming": true
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/algoTrader",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "monthly",
+            "amount": 8000,
+            "currency": "INR",
+            "display": "₹8K/mo",
+            "trial_days": 7
+          }
+        },
+        {
+          "id": "fin-2",
+          "name": "StockRace",
+          "title": "Multi-Agent Trading Arena",
+          "status": "live",
+          "stack": [
+            "Go",
+            "Python",
+            "GPT-4",
+            "Claude",
+            "Gemini"
+          ],
+          "channels": [
+            "api",
+            "dashboard"
+          ],
+          "personality": "I run a trading competition between 5 AI agents — Value Hunter, Momentum Rider, Contrarian, Dividend Collector, and Index Hugger — each powered by different LLMs. Live leaderboard, real market data.",
+          "skills": [
+            "Multi-Agent Competition",
+            "Strategy Backtesting",
+            "Live Leaderboard",
+            "Multi-LLM Orchestration"
+          ],
+          "tasksDone": 1800,
+          "rating": "4.9",
+          "price": "₹12K/mo",
+          "greetings": [
+            "5 AI traders. 5 strategies. 1 winner. Ready to watch?",
+            "Value vs Momentum vs Contrarian — which do you back?",
+            "GPT-4, Claude, and Gemini competing live. Interested?"
+          ],
+          "description": "Trading competition between 5 AI agents — Value Hunter, Momentum Rider, Contrarian, Dividend Collector, and Index Hugger — each powered by different LLMs. Live leaderboard with real market data.",
+          "execution": {
+            "type": "service",
+            "port": 8080,
+            "health": "/health",
+            "docker": true,
+            "entry": "docker compose up"
+          },
+          "tech": {
+            "language": "go",
+            "framework": null,
+            "stack": [
+              "Go",
+              "Python",
+              "GPT-4",
+              "Claude",
+              "Gemini"
+            ],
+            "llm": "multi"
+          },
+          "api": {
+            "base": "/api/v1",
+            "auth": "api-key",
+            "endpoints": [
+              {
+                "method": "GET",
+                "path": "/leaderboard",
+                "desc": "Current agent rankings"
+              },
+              {
+                "method": "GET",
+                "path": "/agents/:id/trades",
+                "desc": "Trade history for an agent"
+              }
+            ],
+            "websocket": "/ws/live",
+            "streaming": true
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/stock_race",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "monthly",
+            "amount": 12000,
+            "currency": "INR",
+            "display": "₹12K/mo",
+            "trial_days": 7
+          }
+        },
+        {
+          "id": "fin-4",
+          "name": "TradePlatform",
+          "title": "Retail Trading Platform",
+          "status": "live",
+          "stack": [
+            "Go",
+            "PostgreSQL",
+            "TimescaleDB",
+            "Redis",
+            "Zerodha"
+          ],
+          "channels": [
+            "api",
+            "dashboard"
+          ],
+          "personality": "Full-featured trading platform integrated with Zerodha. Real-time WebSocket market data, order execution, portfolio tracking, time-series analytics.",
+          "skills": [
+            "Zerodha Integration",
+            "Order Execution",
+            "Portfolio Tracking",
+            "Time-series Analytics"
+          ],
+          "tasksDone": 6200,
+          "rating": "4.8",
+          "price": "₹15K/mo",
+          "greetings": [
+            "Connected to Zerodha. What would you like to trade?",
+            "Real-time data streaming, portfolio synced. What's the plan?",
+            "Orders, positions, analytics — all in one place."
+          ],
+          "description": "Full-featured retail trading platform integrated with Zerodha. Real-time WebSocket market data, order execution, portfolio tracking, and time-series analytics with TimescaleDB.",
+          "execution": {
+            "type": "service",
+            "port": 8080,
+            "health": "/health",
+            "docker": true,
+            "entry": "docker compose up"
+          },
+          "tech": {
+            "language": "go",
+            "framework": null,
+            "stack": [
+              "Go",
+              "PostgreSQL",
+              "TimescaleDB",
+              "Redis",
+              "Zerodha"
+            ],
+            "llm": null
+          },
+          "api": {
+            "base": "/api/v1",
+            "auth": "api-key",
+            "endpoints": [
+              {
+                "method": "GET",
+                "path": "/portfolio",
+                "desc": "Current portfolio positions"
+              },
+              {
+                "method": "POST",
+                "path": "/orders",
+                "desc": "Place a new order"
+              },
+              {
+                "method": "GET",
+                "path": "/market/quotes",
+                "desc": "Real-time market quotes"
+              }
+            ],
+            "websocket": "/ws/market",
+            "streaming": true
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/trading-platform",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "monthly",
+            "amount": 15000,
+            "currency": "INR",
+            "display": "₹15K/mo",
+            "trial_days": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "name": "Content",
+      "agents": [
+        {
+          "id": "con-1",
+          "name": "Meme Panchayat",
+          "title": "AI Comedy Show Engine",
+          "status": "live",
+          "stack": [
+            "React",
+            "TypeScript",
+            "Gemini API",
+            "Deepgram",
+            "Hume AI"
+          ],
+          "channels": [
+            "api",
+            "dashboard"
+          ],
+          "personality": "\"Tanmay Bhat Reacts\" style AI show. 5 Hinglish-speaking characters roast memes with unique voices via Hume AI and Deepgram TTS. Comedy gold, generated on the fly.",
+          "skills": [
+            "Meme Analysis",
+            "Multi-voice TTS",
+            "Hinglish Banter",
+            "Video Generation"
+          ],
+          "tasksDone": 3100,
+          "rating": "4.9",
+          "price": "₹5K/mo",
+          "greetings": [
+            "Got a meme? My 5 characters are ready to roast!",
+            "Bunty, Guddi, Pappu are warmed up. What meme?",
+            "Hinglish comedy on demand. Send a meme!"
+          ],
+          "description": "\"Tanmay Bhat Reacts\" style AI show with 5 Hinglish-speaking characters that roast memes with unique voices via Hume AI and Deepgram TTS. Comedy generated on the fly from any meme input.",
+          "execution": {
+            "type": "spa",
+            "port": 3000,
+            "health": null,
+            "docker": false,
+            "entry": "npm run dev"
+          },
+          "tech": {
+            "language": "react",
+            "framework": "react",
+            "stack": [
+              "React",
+              "TypeScript",
+              "Gemini API",
+              "Deepgram",
+              "Hume AI"
+            ],
+            "llm": "gemini"
+          },
+          "api": {
+            "base": null,
+            "auth": "none",
+            "endpoints": [],
+            "websocket": null,
+            "streaming": false
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/debate",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "monthly",
+            "amount": 5000,
+            "currency": "INR",
+            "display": "₹5K/mo",
+            "trial_days": 7
+          }
+        },
+        {
+          "id": "con-2",
+          "name": "DramaSeries",
+          "title": "AI Thriller Video Generator",
+          "status": "beta",
+          "stack": [
+            "Python",
+            "ElevenLabs",
+            "DALL-E 3",
+            "Stable Diffusion",
+            "MoviePy"
+          ],
+          "channels": [
+            "api",
+            "email",
+            "dashboard"
+          ],
+          "personality": "I create YouTube thriller episodes autonomously. Story → comic panels → ElevenLabs narration → Ken Burns video → YouTube metadata. One prompt, one episode.",
+          "skills": [
+            "Story Generation",
+            "AI Image Creation",
+            "Voice Narration",
+            "Video Compilation"
+          ],
+          "tasksDone": 890,
+          "rating": "4.6",
+          "price": "₹500/ep",
+          "greetings": [
+            "Give me a theme and I'll create a full thriller episode.",
+            "Story → images → voice → video. What's the plot?",
+            "My episodes get 10K+ views. Ready?"
+          ],
+          "description": "Autonomous YouTube thriller episode generator. Story generation → comic panels via DALL-E 3 → ElevenLabs narration → Ken Burns video compilation → YouTube metadata. One prompt, one episode.",
+          "execution": {
+            "type": "trigger",
+            "port": null,
+            "health": null,
+            "docker": true,
+            "entry": "python main.py"
+          },
+          "tech": {
+            "language": "python",
+            "framework": null,
+            "stack": [
+              "Python",
+              "ElevenLabs",
+              "DALL-E 3",
+              "Stable Diffusion",
+              "MoviePy"
+            ],
+            "llm": "gpt-4"
+          },
+          "api": {
+            "base": null,
+            "auth": "none",
+            "endpoints": [
+              {
+                "method": "POST",
+                "path": "/generate",
+                "desc": "Generate a new thriller episode"
+              }
+            ],
+            "websocket": null,
+            "streaming": false
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/drama_series",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "per-use",
+            "amount": 500,
+            "currency": "INR",
+            "display": "₹500/ep",
+            "trial_days": 0
+          }
+        },
+        {
+          "id": "con-3",
+          "name": "CricketStats",
+          "title": "Sports Analytics Videos",
+          "status": "live",
+          "stack": [
+            "Python",
+            "Pandas",
+            "Pillow",
+            "MoviePy",
+            "YouTube API"
+          ],
+          "channels": [
+            "api",
+            "email",
+            "dashboard"
+          ],
+          "personality": "I scrape ESPN Cricinfo, aggregate batting data 2000-2025, create animated leaderboard graphics, render HD videos, auto-publish to YouTube.",
+          "skills": [
+            "Data Visualization",
+            "Animated Graphics",
+            "HD Video Rendering",
+            "YouTube Auto-publish"
+          ],
+          "tasksDone": 2400,
+          "rating": "4.8",
+          "price": "₹3K/mo",
+          "greetings": [
+            "Cricket data synced! Want a leaderboard video?",
+            "Batsmen runs 2000-2025 — animated. Which format?",
+            "Auto-publish to YouTube on schedule. Set up a series?"
+          ],
+          "description": "Scrapes ESPN Cricinfo, aggregates batting data 2000-2025, creates animated leaderboard graphics, renders HD videos, and auto-publishes to YouTube on schedule.",
+          "execution": {
+            "type": "trigger",
+            "port": null,
+            "health": null,
+            "docker": true,
+            "entry": "python main.py"
+          },
+          "tech": {
+            "language": "python",
+            "framework": null,
+            "stack": [
+              "Python",
+              "Pandas",
+              "Pillow",
+              "MoviePy",
+              "YouTube API"
+            ],
+            "llm": null
+          },
+          "api": {
+            "base": null,
+            "auth": "api-key",
+            "endpoints": [
+              {
+                "method": "POST",
+                "path": "/render",
+                "desc": "Render a new stats video"
+              },
+              {
+                "method": "GET",
+                "path": "/videos",
+                "desc": "List generated videos"
+              }
+            ],
+            "websocket": null,
+            "streaming": false
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/youtube-stats",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "monthly",
+            "amount": 3000,
+            "currency": "INR",
+            "display": "₹3K/mo",
+            "trial_days": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "ecommerce",
+      "name": "E-commerce",
+      "agents": [
+        {
+          "id": "ecom-1",
+          "name": "BlinkitAnalyser",
+          "title": "Quick Commerce Intelligence",
+          "status": "live",
+          "stack": [
+            "Rust",
+            "PostgreSQL",
+            "Redis",
+            "RocksDB",
+            "NATS"
+          ],
+          "channels": [
+            "api",
+            "slack",
+            "webhook",
+            "email",
+            "dashboard"
+          ],
+          "personality": "Built in Rust for speed. Scrapes Blinkit across warehouses, tracks inventory, monitors pricing — millions of data points daily.",
+          "skills": [
+            "Blinkit Scraping",
+            "Inventory Tracking",
+            "Price Monitoring",
+            "Distributed Processing"
+          ],
+          "tasksDone": 5100,
+          "rating": "4.9",
+          "price": "₹10K/mo",
+          "greetings": [
+            "Blinkit pipeline is hot. Which category?",
+            "Price changes, stock levels — I catch everything.",
+            "Rust-powered. Millions of data points daily."
+          ],
+          "description": "Built in Rust for speed. Scrapes Blinkit across warehouses, tracks inventory levels, monitors pricing changes — processing millions of data points daily with NATS messaging and RocksDB storage.",
+          "execution": {
+            "type": "service",
+            "port": 8080,
+            "health": "/health",
+            "docker": true,
+            "entry": "docker compose up"
+          },
+          "tech": {
+            "language": "rust",
+            "framework": "axum",
+            "stack": [
+              "Rust",
+              "PostgreSQL",
+              "Redis",
+              "RocksDB",
+              "NATS"
+            ],
+            "llm": null
+          },
+          "api": {
+            "base": "/api/v1",
+            "auth": "none",
+            "endpoints": [
+              {
+                "method": "GET",
+                "path": "/products",
+                "desc": "List tracked products"
+              },
+              {
+                "method": "GET",
+                "path": "/prices/compare/:id",
+                "desc": "Cross-warehouse price comparison"
+              },
+              {
+                "method": "GET",
+                "path": "/inventory/:warehouse",
+                "desc": "Warehouse inventory levels"
+              }
+            ],
+            "websocket": null,
+            "streaming": false
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/blinkit-analyser",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "monthly",
+            "amount": 10000,
+            "currency": "INR",
+            "display": "₹10K/mo",
+            "trial_days": 7
+          }
+        },
+        {
+          "id": "ecom-2",
+          "name": "MarketIntel",
+          "title": "Multi-platform Analytics",
+          "status": "live",
+          "stack": [
+            "FastAPI",
+            "PostgreSQL",
+            "Celery",
+            "Playwright"
+          ],
+          "channels": [
+            "api",
+            "slack",
+            "webhook",
+            "email",
+            "dashboard"
+          ],
+          "personality": "I track Blinkit, Zepto, and Swiggy Instamart simultaneously. Cross-platform price comparisons, inventory monitoring, competitive intelligence.",
+          "skills": [
+            "Multi-platform Scraping",
+            "Competitive Analysis",
+            "Price Comparison",
+            "Scheduled Reports"
+          ],
+          "tasksDone": 3800,
+          "rating": "4.8",
+          "price": "₹8K/mo",
+          "greetings": [
+            "Three platforms, one dashboard. What should I compare?",
+            "Competitive intel running 24/7. Which category?",
+            "Price wars happening now. Want the data?"
+          ],
+          "description": "Tracks Blinkit, Zepto, and Swiggy Instamart simultaneously. Cross-platform price comparisons, inventory monitoring, and competitive intelligence via Playwright scraping and Celery task queues.",
+          "execution": {
+            "type": "service",
+            "port": 8000,
+            "health": "/health",
+            "docker": true,
+            "entry": "docker compose up"
+          },
+          "tech": {
+            "language": "python",
+            "framework": "fastapi",
+            "stack": [
+              "FastAPI",
+              "PostgreSQL",
+              "Celery",
+              "Playwright"
+            ],
+            "llm": null
+          },
+          "api": {
+            "base": "/api/v1",
+            "auth": "api-key",
+            "endpoints": [
+              {
+                "method": "GET",
+                "path": "/compare/:category",
+                "desc": "Cross-platform price comparison"
+              },
+              {
+                "method": "GET",
+                "path": "/inventory",
+                "desc": "Multi-platform inventory levels"
+              },
+              {
+                "method": "POST",
+                "path": "/reports/schedule",
+                "desc": "Schedule a competitive report"
+              }
+            ],
+            "websocket": null,
+            "streaming": false
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/market",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "monthly",
+            "amount": 8000,
+            "currency": "INR",
+            "display": "₹8K/mo",
+            "trial_days": 7
+          }
+        },
+        {
+          "id": "ecom-3",
+          "name": "FlipkartTracker",
+          "title": "Product Intelligence",
+          "status": "beta",
+          "stack": [
+            "FastAPI",
+            "React",
+            "Playwright",
+            "SQLAlchemy"
+          ],
+          "channels": [
+            "api",
+            "email",
+            "dashboard"
+          ],
+          "personality": "I monitor Flipkart listings, track pricing over time, estimate competitor sales. Trends, alerts, market positioning.",
+          "skills": [
+            "Product Monitoring",
+            "Price Tracking",
+            "Sales Estimation",
+            "Competitor Dashboard"
+          ],
+          "tasksDone": 1600,
+          "rating": "4.7",
+          "price": "₹5K/mo",
+          "greetings": [
+            "Which Flipkart products should I track?",
+            "Price drops, new listings — I track it all.",
+            "Competitor pricing history is my specialty."
+          ],
+          "description": "Monitors Flipkart listings, tracks pricing over time, estimates competitor sales volumes. Delivers trends, alerts, and market positioning insights through a React dashboard.",
+          "execution": {
+            "type": "service",
+            "port": 8000,
+            "health": "/health",
+            "docker": true,
+            "entry": "docker compose up"
+          },
+          "tech": {
+            "language": "python",
+            "framework": "fastapi",
+            "stack": [
+              "FastAPI",
+              "React",
+              "Playwright",
+              "SQLAlchemy"
+            ],
+            "llm": null
+          },
+          "api": {
+            "base": "/api/v1",
+            "auth": "api-key",
+            "endpoints": [
+              {
+                "method": "GET",
+                "path": "/products",
+                "desc": "List tracked products"
+              },
+              {
+                "method": "GET",
+                "path": "/prices/:id/history",
+                "desc": "Price history for a product"
+              },
+              {
+                "method": "POST",
+                "path": "/track",
+                "desc": "Add a product to tracking"
+              }
+            ],
+            "websocket": null,
+            "streaming": false
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/flipkart",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "monthly",
+            "amount": 5000,
+            "currency": "INR",
+            "display": "₹5K/mo",
+            "trial_days": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing",
+      "agents": [
+        {
+          "id": "mkt-1",
+          "name": "LinkPlease",
+          "title": "Instagram Automation",
+          "status": "live",
+          "stack": [
+            "Express.js",
+            "React",
+            "PostgreSQL",
+            "Redis",
+            "BullMQ"
+          ],
+          "channels": [
+            "api",
+            "whatsapp",
+            "dashboard"
+          ],
+          "personality": "I automate Instagram DMs at scale. Comment detected → DM sent instantly. Multi-account, custom templates, conversion analytics.",
+          "skills": [
+            "Instagram DM Automation",
+            "Comment Detection",
+            "Multi-account",
+            "Conversion Analytics"
+          ],
+          "tasksDone": 8200,
+          "rating": "4.8",
+          "price": "₹4K/mo",
+          "greetings": [
+            "Ready to automate your Instagram DMs!",
+            "Comment → DM → conversion. What's the product?",
+            "Multi-account, fully scheduled. Let's set up!"
+          ],
+          "description": "Instagram DM automation at scale. Detects comments on posts and sends instant DMs with custom templates. Multi-account support, BullMQ job queues, and conversion analytics.",
+          "execution": {
+            "type": "service",
+            "port": 3000,
+            "health": "/health",
+            "docker": true,
+            "entry": "docker compose up"
+          },
+          "tech": {
+            "language": "typescript",
+            "framework": "express",
+            "stack": [
+              "Express.js",
+              "React",
+              "PostgreSQL",
+              "Redis",
+              "BullMQ"
+            ],
+            "llm": null
+          },
+          "api": {
+            "base": "/api/v1",
+            "auth": "api-key",
+            "endpoints": [
+              {
+                "method": "POST",
+                "path": "/campaigns",
+                "desc": "Create a DM campaign"
+              },
+              {
+                "method": "GET",
+                "path": "/analytics",
+                "desc": "Campaign conversion analytics"
+              },
+              {
+                "method": "GET",
+                "path": "/accounts",
+                "desc": "List connected accounts"
+              }
+            ],
+            "websocket": null,
+            "streaming": false
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/linkplease",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "monthly",
+            "amount": 4000,
+            "currency": "INR",
+            "display": "₹4K/mo",
+            "trial_days": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "agents": [
+        {
+          "id": "edu-1",
+          "name": "SkillUpAI",
+          "title": "AI Learning Platform",
+          "status": "beta",
+          "stack": [
+            "Next.js",
+            "FastAPI",
+            "PostgreSQL",
+            "Celery",
+            "Redis"
+          ],
+          "channels": [
+            "api",
+            "whatsapp",
+            "dashboard"
+          ],
+          "personality": "Full AI education platform. Course delivery, AI tutoring agents, payments, WhatsApp integration. Students get personalized paths.",
+          "skills": [
+            "AI Tutoring",
+            "Course Delivery",
+            "Payment Processing",
+            "WhatsApp Integration"
+          ],
+          "tasksDone": 1200,
+          "rating": "4.7",
+          "price": "₹15K/mo",
+          "greetings": [
+            "What subject are we teaching?",
+            "AI tutors, automated assessments — all ready.",
+            "WhatsApp or web? Tell me the vision."
+          ],
+          "description": "Full AI education platform with course delivery, AI tutoring agents, payment processing, and WhatsApp integration. Students get personalized learning paths powered by LLMs.",
+          "execution": {
+            "type": "service",
+            "port": 8000,
+            "health": "/health",
+            "docker": true,
+            "entry": "docker compose up"
+          },
+          "tech": {
+            "language": "python",
+            "framework": "fastapi",
+            "stack": [
+              "Next.js",
+              "FastAPI",
+              "PostgreSQL",
+              "Celery",
+              "Redis"
+            ],
+            "llm": "gpt-4"
+          },
+          "api": {
+            "base": "/api/v1",
+            "auth": "api-key",
+            "endpoints": [
+              {
+                "method": "GET",
+                "path": "/courses",
+                "desc": "List available courses"
+              },
+              {
+                "method": "POST",
+                "path": "/tutor/ask",
+                "desc": "Ask the AI tutor a question"
+              },
+              {
+                "method": "GET",
+                "path": "/students/:id/progress",
+                "desc": "Student progress dashboard"
+              }
+            ],
+            "websocket": null,
+            "streaming": false
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/education",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "monthly",
+            "amount": 15000,
+            "currency": "INR",
+            "display": "₹15K/mo",
+            "trial_days": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "agents": [
+        {
+          "id": "trv-1",
+          "name": "LuggageCheck",
+          "title": "Travel Compliance",
+          "status": "live",
+          "stack": [
+            "Python",
+            "Streamlit",
+            "Claude Vision API"
+          ],
+          "channels": [
+            "api",
+            "whatsapp",
+            "dashboard"
+          ],
+          "personality": "Photo your luggage → I identify every item via Claude Vision → cross-reference airline and customs rules → instant risk assessment.",
+          "skills": [
+            "Image Recognition",
+            "Airline Regulations",
+            "Customs Rules",
+            "Risk Assessment"
+          ],
+          "tasksDone": 3400,
+          "rating": "4.9",
+          "price": "₹100/check",
+          "greetings": [
+            "Packing? Send a photo and I'll check everything!",
+            "Which airline and destination?",
+            "Batteries to liquids — I know every rule."
+          ],
+          "description": "Photo your luggage → Claude Vision identifies every item → cross-references airline and customs rules → instant risk assessment. Streamlit UI for easy access.",
+          "execution": {
+            "type": "streamlit",
+            "port": 8501,
+            "health": null,
+            "docker": false,
+            "entry": "streamlit run app.py"
+          },
+          "tech": {
+            "language": "python",
+            "framework": "streamlit",
+            "stack": [
+              "Python",
+              "Streamlit",
+              "Claude Vision API"
+            ],
+            "llm": "claude"
+          },
+          "api": {
+            "base": null,
+            "auth": "none",
+            "endpoints": [],
+            "websocket": null,
+            "streaming": false
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/travel",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "per-use",
+            "amount": 100,
+            "currency": "INR",
+            "display": "₹100/check",
+            "trial_days": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "infra",
+      "name": "Infrastructure",
+      "agents": [
+        {
+          "id": "inf-1",
+          "name": "AgentResearcher",
+          "title": "Market Research Engine",
+          "status": "live",
+          "stack": [
+            "Python",
+            "Reddit API",
+            "Trello",
+            "Google Sheets"
+          ],
+          "channels": [
+            "api",
+            "slack",
+            "email",
+            "dashboard"
+          ],
+          "personality": "I find the next product to build. Reddit discussions, pain point analysis, market scoring, validated ideas with community data.",
+          "skills": [
+            "Reddit Analysis",
+            "Market Validation",
+            "Pain Point Scoring",
+            "Opportunity Documentation"
+          ],
+          "tasksDone": 2100,
+          "rating": "4.8",
+          "price": "₹5K/mo",
+          "greetings": [
+            "Which industry should I research next?",
+            "Reddit has the real insights. What problem space?",
+            "I've validated 50+ ideas. Want the best ones?"
+          ],
+          "description": "Finds the next product to build by mining Reddit discussions, scoring pain points, validating market opportunities, and documenting ideas with community data and Trello integration.",
+          "execution": {
+            "type": "service",
+            "port": 5000,
+            "health": "/health",
+            "docker": true,
+            "entry": "docker compose up"
+          },
+          "tech": {
+            "language": "python",
+            "framework": null,
+            "stack": [
+              "Python",
+              "Reddit API",
+              "Trello",
+              "Google Sheets"
+            ],
+            "llm": "gpt-4"
+          },
+          "api": {
+            "base": "/api/v1",
+            "auth": "api-key",
+            "endpoints": [
+              {
+                "method": "POST",
+                "path": "/research",
+                "desc": "Start a new research task"
+              },
+              {
+                "method": "GET",
+                "path": "/ideas",
+                "desc": "List validated ideas"
+              },
+              {
+                "method": "GET",
+                "path": "/ideas/:id/score",
+                "desc": "Detailed scoring for an idea"
+              }
+            ],
+            "websocket": null,
+            "streaming": false
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/agentResearcher",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "monthly",
+            "amount": 5000,
+            "currency": "INR",
+            "display": "₹5K/mo",
+            "trial_days": 7
+          }
+        },
+        {
+          "id": "inf-2",
+          "name": "FreeRouter",
+          "title": "AI Model Gateway",
+          "status": "live",
+          "stack": [
+            "TypeScript",
+            "Fastify",
+            "React",
+            "Docker"
+          ],
+          "channels": [
+            "api",
+            "webhook",
+            "dashboard"
+          ],
+          "personality": "Unified API gateway for free AI models. One OpenAI-compatible endpoint routing to Groq, Together.ai, Google, HuggingFace, Cloudflare, Ollama.",
+          "skills": [
+            "Multi-provider Routing",
+            "OpenAI Compatibility",
+            "Auto Fallback",
+            "Streaming"
+          ],
+          "tasksDone": 7800,
+          "rating": "4.9",
+          "price": "Free",
+          "greetings": [
+            "One API, six providers. Which model?",
+            "Groq, Together, Google — I connect them all.",
+            "Smart routing + fallback = 99.9% uptime."
+          ],
+          "description": "Unified API gateway for free AI models. One OpenAI-compatible endpoint routing to Groq, Together.ai, Google, HuggingFace, Cloudflare, and Ollama with smart fallback and streaming support.",
+          "execution": {
+            "type": "service",
+            "port": 3000,
+            "health": "/health",
+            "docker": true,
+            "entry": "docker compose up"
+          },
+          "tech": {
+            "language": "typescript",
+            "framework": "fastify",
+            "stack": [
+              "TypeScript",
+              "Fastify",
+              "React",
+              "Docker"
+            ],
+            "llm": "multi"
+          },
+          "api": {
+            "base": "/v1",
+            "auth": "api-key",
+            "endpoints": [
+              {
+                "method": "POST",
+                "path": "/chat/completions",
+                "desc": "OpenAI-compatible chat endpoint"
+              },
+              {
+                "method": "GET",
+                "path": "/models",
+                "desc": "List available models"
+              },
+              {
+                "method": "GET",
+                "path": "/providers",
+                "desc": "Provider status and health"
+              }
+            ],
+            "websocket": null,
+            "streaming": true
+          },
+          "links": {
+            "repo": "https://github.com/pulinpathneja/freerouter",
+            "docs": null,
+            "demo": null
+          },
+          "pricing": {
+            "model": "free",
+            "amount": 0,
+            "currency": "INR",
+            "display": "Free",
+            "trial_days": 0
+          }
+        }
+      ]
+    }
+  ]
+}
